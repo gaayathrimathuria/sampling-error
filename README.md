@@ -2,6 +2,8 @@
 
 A simulation study of how the error of an estimate shrinks as sample size grows, written as a blog post for a Computational Probability course (Deliverable 2).
 
+**[Read the blog post](https://gaayathrimathuria.github.io/sampling-error/clinic-waiting-room.html)**
+
 ## The question
 
 A researcher times 100 patients in a clinic waiting room to estimate the average wait. Their advisor asks them to cut the error in half. Is doubling the sample size enough?
@@ -21,7 +23,7 @@ MSE has a log-log slope of about −1, so the typical error (RMSE) has a slope o
 | File | Description |
 |---|---|
 | `clinic-waiting-room.ipynb` | Source notebook with code, figures and write-up |
-| `clinic-waiting-room.html` | Rendered blog post (download and open in a browser) |
+| `clinic-waiting-room.html` | Rendered blog post ([view online](https://gaayathrimathuria.github.io/sampling-error/clinic-waiting-room.html)) |
 | `*.png` | Images used in the post |
 
 ## Running it
